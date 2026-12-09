@@ -12,15 +12,11 @@
 
 Anatolia-Alpha açık deniz platformunda geçen, Three.js tabanlı 3D kriz yönetimi ve mühendislik simülasyonu.
 
-## Oyun / Uygulama Görselleri
+## Oyun / Uygulama Görseleri
 
-| Giriş ekranı | Platform vardiya görünümü |
-|---|---|
-| ![Giriş ekranı](docs/ekran-1-giris-ekrani.png) | ![Platform vardiya görünümü](docs/ekran-2-platform-vardiya.png) |
-
-| Görev alanı görünümü | Müdahale ve operasyon görünümü |
-|---|---|
-| ![Görev alanı görünümü](docs/ekran-3-gorev-alani.png) | ![Müdahale ve operasyon görünümü](docs/ekran-4-mudahale-gorunumu.png) |
+<p align="center">
+  <img src="docs/ekran-1-giris-ekrani.png" alt="Kuzey Tac: Offshore Mimari ekran görünümü" width="800">
+</p>
 
 ## Özellikler
 
