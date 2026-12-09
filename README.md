@@ -14,13 +14,13 @@ Anatolia-Alpha açık deniz platformunda geçen, Three.js tabanlı 3D kriz yöne
 
 ## Oyun / Uygulama Görselleri
 
-| Giriş ekranı | Platform ve operasyon görünümü |
+| Giriş ekranı | Platform vardiya görünümü |
 |---|---|
-| ![Giriş ekranı](docs/ekran-1-giris.png) | ![Platform ve operasyon görünümü](docs/ekran-2-platform.png) |
+| ![Giriş ekranı](docs/ekran-1-giris-ekrani.png) | ![Platform vardiya görünümü](docs/ekran-2-platform-vardiya.png) |
 
-| Vardiya ve görev anı | Kriz müdahale görünümü |
+| Görev alanı görünümü | Müdahale ve operasyon görünümü |
 |---|---|
-| ![Vardiya ve görev anı](docs/ekran-3-vardiya.png) | ![Kriz müdahale görünümü](docs/ekran-4-operasyon.png) |
+| ![Görev alanı görünümü](docs/ekran-3-gorev-alani.png) | ![Müdahale ve operasyon görünümü](docs/ekran-4-mudahale-gorunumu.png) |
 
 ## Özellikler
 
