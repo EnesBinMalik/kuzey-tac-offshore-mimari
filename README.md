@@ -1,6 +1,24 @@
 # Kuzey Taç: Offshore Mimari
 
+<div align="center">
+
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-111111?logo=threedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-2ea44f)
+
+**3D Açık Deniz Platformu ve Kriz Simülasyonu**
+
+[Canlı Depo](https://github.com/EnesBinMalik/kuzey-tac-offshore-mimari) • [Sorun Bildir](https://github.com/EnesBinMalik/kuzey-tac-offshore-mimari/issues) • [Lisans](#lisans)
+
+</div>
+
 Anatolia-Alpha açık deniz platformunda geçen, Three.js tabanlı 3D kriz yönetimi ve mühendislik simülasyonu.
+
+## Proje Görselleri
+
+<p align="center">
+  <img src="docs/gorsel-1-hero.png" alt="Kuzey Taç: Offshore Mimari tanıtım görseli" width="32%" />
+  <img src="docs/gorsel-2-ozellikler.png" alt="Kuzey Taç: Offshore Mimari özellik görseli" width="32%" />
+  <img src="docs/gorsel-3-mimari.png" alt="Kuzey Taç: Offshore Mimari mimari görseli" width="32%" />
+</p>
 
 ## Özellikler
 
@@ -55,9 +73,9 @@ Bu proje MIT Lisansı ile sunulur. Ayrıntılar için `LICENSE` dosyasına bakı
 
 ## Sahiplik ve Haklar
 
-Telif Hakkı (c) 2026 Enes Ozturk. Tum haklari saklidir.
-Bu depodaki icerik, tasarim ve uygulama varliklari Enes Ozturk'e aittir.
-Izinsiz kopyalama, dagitim veya ticari kullanim icin yazar izni gerekir.
+Telif Hakkı (c) 2026 Enes Ozturk. Tüm hakları saklıdır.
+Bu depodaki içerik, tasarım ve uygulama varlıkları Enes Ozturk'e aittir.
+İzinsiz kopyalama, dağıtım veya ticari kullanım için yazar izni gerekir.
 
 ---
-Hazirlayan: Enes Ozturk
+Hazırlayan: Enes Ozturk
