@@ -12,13 +12,15 @@
 
 Anatolia-Alpha açık deniz platformunda geçen, Three.js tabanlı 3D kriz yönetimi ve mühendislik simülasyonu.
 
-## Proje Görselleri
+## Oyun / Uygulama Görselleri
 
-<p align="center">
-  <img src="docs/gorsel-1-hero.png" alt="Kuzey Taç: Offshore Mimari tanıtım görseli" width="32%" />
-  <img src="docs/gorsel-2-ozellikler.png" alt="Kuzey Taç: Offshore Mimari özellik görseli" width="32%" />
-  <img src="docs/gorsel-3-mimari.png" alt="Kuzey Taç: Offshore Mimari mimari görseli" width="32%" />
-</p>
+| Giriş ekranı | Platform ve operasyon görünümü |
+|---|---|
+| ![Giriş ekranı](docs/ekran-1-giris.png) | ![Platform ve operasyon görünümü](docs/ekran-2-platform.png) |
+
+| Vardiya ve görev anı | Kriz müdahale görünümü |
+|---|---|
+| ![Vardiya ve görev anı](docs/ekran-3-vardiya.png) | ![Kriz müdahale görünümü](docs/ekran-4-operasyon.png) |
 
 ## Özellikler
 
